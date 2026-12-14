@@ -39,3 +39,7 @@ python herramientas/generar.py <otra carpeta>  # opcional: otra carpeta con el M
 ```
 
 Abrí `_sitio/index.html` en el navegador. La carpeta `_sitio/` no se sube a git.
+
+## Licencia
+
+© 2026 Cristian Leonel Osorio. Todos los derechos reservados. Ver [LICENSE](./LICENSE). Las tipografías conservan su propia licencia (SIL Open Font License, en `fuentes/`).
