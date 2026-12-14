@@ -57,7 +57,7 @@ Lo vas a usar cada vez que abras el panel o cuando se te haya cerrado la sesión
 
 **Antes de empezar:** necesitás conexión a internet y una cuenta con el rol de coordinador vigente.
 
-1. Abrí el panel en tu navegador (Chrome, Edge o Firefox actualizados). Vas a ver la pantalla «Iniciá sesión». A la izquierda hay un recuadro con «PANEL DE COORDINADORES», «Tu campaña, ciudad por ciudad.» y «Unión Uruguaya».
+1. Abrí el panel en tu navegador (Chrome, Edge o Firefox actualizados). Vas a ver la pantalla «Iniciá sesión». A la izquierda hay un recuadro con «PANEL DE COORDINADORES», «Tu campaña, ciudad por ciudad.» y «© 2026 Cristian Leonel Osorio».
 
 <p align="center"><img src="../imagenes/coordinador/panel-01-acceso-vacio.png" alt="Pantalla 'Iniciá sesión' con los campos vacíos y el botón 'Entrar' apagado" width="760"></p>
 
